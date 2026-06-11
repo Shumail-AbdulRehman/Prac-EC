@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "front_end",
+    "slug": "front-end",
+    "version": "0.0.1",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
