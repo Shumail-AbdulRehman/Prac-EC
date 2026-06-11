@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local agent/Codex state
+.codex/
+.agent/
+.agents/
+
+# Dependencies
+node_modules/
+
+# Local app/tool state
+.expo/
+.bundle/
+.yarn/
+.yarnrc.yml
+.DS_Store
+
+# Logs and build output
+*.log
+dist/
+build/
+coverage/
